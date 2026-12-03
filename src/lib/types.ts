@@ -66,6 +66,7 @@ export interface Game {
   platforms: string[];
   description: string;
   playUrl?: string;
+  award?: string;
   featured?: boolean;
   coverImage?: string;
   content: string;

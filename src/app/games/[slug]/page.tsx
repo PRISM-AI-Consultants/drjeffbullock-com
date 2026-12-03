@@ -61,6 +61,11 @@ export default async function GameDetailPage({ params }: { params: Promise<{ slu
         </div>
 
         <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight">{game.title}</h1>
+        {game.award && (
+          <p className="mt-3 inline-flex items-center gap-2 rounded-full border border-amber-500/60 bg-amber-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+            <span aria-hidden="true">&#9733;</span>{game.award}
+          </p>
+        )}
         <p className="mt-4 text-lg text-muted-foreground">{game.description}</p>
 
         {game.playUrl ? (
