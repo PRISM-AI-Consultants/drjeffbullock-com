@@ -258,8 +258,8 @@ export default async function HomePage() {
             <div className="relative aspect-video overflow-hidden rounded-[var(--radius-md)] bg-background/10">
               <iframe
                 className="absolute inset-0 h-full w-full"
-                src="https://www.youtube.com/embed/kYzsCgEEsjs?rel=0"
-                title="What Are We Building? A film about AI, opportunity and giving"
+                src="https://www.youtube.com/embed/3B1Y-1mE48o?rel=0"
+                title="What Are We Building? | If AI Gave You an Hour Back"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
@@ -270,13 +270,11 @@ export default async function HomePage() {
                 What are we building?
               </h2>
               <p className="mt-6 font-serif text-[1.1rem] leading-relaxed text-background/75">
-                Turn AI into human capability. Turn capability into opportunity. Turn opportunity into generosity at scale. Here is how PRISM, VersAssist, the Lehigh Valley goal and both dreams fit together.
-              </p>
+                If AI gave you an hour back today, who would be able to tell? In this short film, I share how PRISM AI Consultants and VersAssist fit into two dreams I have for the Lehigh Valley and beyond.</p>
               <p className="mt-5 font-serif text-[1.02rem] leading-relaxed text-background/60">
-                Every frame is code: no cameras, no stock footage, no AI images. Narrated in my AI voice clone, scored with music from my own catalogue.
-              </p>
+                Made with AI dramatizations, my ElevenLabs voice clone and original C++ animation. My digital twin delivers the closing message.</p>
               <a
-                href="https://youtu.be/kYzsCgEEsjs"
+                href="https://youtu.be/3B1Y-1mE48o"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:opacity-80 transition-opacity"
