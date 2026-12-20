@@ -259,7 +259,7 @@ export default async function HomePage() {
               <iframe
                 className="absolute inset-0 h-full w-full"
                 src="https://www.youtube.com/embed/3B1Y-1mE48o?rel=0"
-                title="What Are We Building? | If AI Gave You an Hour Back"
+                title="What Are We Building? | The Mission Behind PRISM and VersAssist"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
